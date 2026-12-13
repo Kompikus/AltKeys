@@ -41,3 +41,35 @@ From the repository root, run the following command in PowerShell on Windows.
 ```
 
 The script uses the Windows .NET Framework compiler and writes the executable to `..\outputs\AltKeys\AltKeys.exe`, relative to the repository root. You can move the executable to a permanent folder before enabling startup. Rules are stored per user in `%LOCALAPPDATA%\AltKeys\rules.xml`.
+
+## Original prompt
+
+```text
+Замена нажатий клавиш
+
+Нужно написать приложение для Windows для замены поведения клавиш.
+
+Так например
+
+например при нажатии клавишь
+
+Alt-C - должна производиться тоже действие что и при нажатии клавиши Ctrl-C
+
+Alt-V - должна производиться тоже действие что и при нажатии клавиши Ctrl-V
+
+Alt-X - должна производиться тоже действие что и при нажатии клавиши Ctrl-X
+
+Alt-A - должна производиться тоже действие что и при нажатии клавиши Ctrl-A
+
+Alt-Z - должна производиться тоже действие что и при нажатии клавиши Ctrl-Z
+
+Раскладка и регистр не должны влиять на работу.
+
+Должен быть небольшой интерфейс настроек, в котором можно
+
+- Включить/выключить автозапуск приложения при загрузке компьютера
+- Включить/выключить замену той или иной клавиши
+- Возможность добавить свои варианты переназначения клавиш.
+
+Приложение должно быть в виде одного .exe файла и иметь совместимость с Windows 10 и 11
+```
