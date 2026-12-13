@@ -2,6 +2,12 @@
 
 AltKeys is a single-file keyboard remapper for Windows 10 and 11. It lets you use Alt for common editing shortcuts while keeping the original Ctrl shortcuts available.
 
+## How it was built
+
+AltKeys is a **100% vibe-coded** application. AI generated all of its code from natural-language instructions.
+
+The application is written in **C#** on .NET Framework. It uses **Windows Forms** for the settings interface and the **Windows API** to intercept keystrokes and send replacement shortcuts. The build script is written in **PowerShell**.
+
 ## Default shortcuts
 
 | Press | AltKeys sends | Action |
