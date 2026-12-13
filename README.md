@@ -2,6 +2,11 @@
 
 AltKeys is a single-file keyboard remapper for Windows 10 and 11. It lets you use Alt for common editing shortcuts while keeping the original Ctrl shortcuts available.
 
+## Download for Windows
+
+- [Download the installer](https://github.com/Kompikus/AltKeys/raw/refs/heads/main/dist/AltKeys-Setup.exe) to install AltKeys for your Windows account and add a Start menu shortcut. The option to start AltKeys at sign-in is checked by default. You can uncheck it during setup or change it later in settings.
+- [Download the portable executable](https://github.com/Kompikus/AltKeys/raw/refs/heads/main/dist/AltKeys.exe) to run AltKeys directly from a folder of your choice.
+
 ## How it was built
 
 AltKeys is a **100% vibe-coded** application. AI generated all of its code from natural-language instructions.
@@ -41,6 +46,8 @@ From the repository root, run the following command in PowerShell on Windows.
 ```
 
 The script uses the Windows .NET Framework compiler and writes the executable to `..\outputs\AltKeys\AltKeys.exe`, relative to the repository root. You can move the executable to a permanent folder before enabling startup. Rules are stored per user in `%LOCALAPPDATA%\AltKeys\rules.xml`.
+
+To rebuild the installer, copy the newly built executable to `dist\AltKeys.exe`, then compile `installer\AltKeys.iss` with Inno Setup 6. The installer is written to `dist\AltKeys-Setup.exe`.
 
 ## Original prompt
 
